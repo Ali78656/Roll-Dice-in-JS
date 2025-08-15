@@ -1,0 +1,35 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: darkgoldenrod;
+    text-align: center;
+}
+.roll{
+    font-size: 2rem;
+    font-family: sans-serif;
+    color: red;
+}
+.b{
+    font-size: 2rem;
+    width: 20%;
+    padding: 5px,10px;
+    border-radius: 10px;
+    background-color: darkgray;
+}
+.value{
+    font-size: 3rem;
+    color: crimson;
+}
+.container{
+    margin-top: 150px;
+    margin-left: 370px;
+    background-color: bisque;
+    width: 40%;
+    padding: 10px;
+    border-radius: 10px;
+}
+.value{
+    /* display: none; */
+}
